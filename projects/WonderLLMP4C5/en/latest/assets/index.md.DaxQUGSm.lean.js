@@ -1,0 +1,1 @@
+import{_ as t,o,c as a,ak as r}from"./chunks/framework.CGUcGvii.js";const m=JSON.parse('{"title":"WonderLLM P4C5","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),n={name:"index.md"};function s(i,e,c,d,l,_){return o(),a("div",null,[...e[0]||(e[0]=[r("",2)])])}const u=t(n,[["render",s]]);export{m as __pageData,u as default};
